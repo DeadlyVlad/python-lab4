@@ -1,0 +1,7 @@
+{
+  "input_file": "steve_jobs.txt",
+  "target_lang": "de",
+  "module": "googletrans4",
+  "output": "screen",
+  "sentences": 3
+}
